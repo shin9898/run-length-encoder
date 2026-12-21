@@ -7,3 +7,12 @@
 ## 状態: 作業中（最初のコミット）
 
 このレポートは失敗時にも差分が残るよう、作業開始時にコミットしている。以降の段階で追記する。
+
+## 中間記録（submit 前）
+
+- 環境ゲート: Cursor 同梱 Node v24.22.1 を使用（適格）
+- キー有効性ゲート: 有効（03:10:18Z、`status --competition` rc=0、entries made 0）
+- 提出対象: `maint/run-length-encoder-build-190` 先端 `c8338698c838d4f8216b9e3bf1ba04cebf372bd5`（origin に存在）
+- bundle_sha256: kit・サイト 3 者一致 `aaa35f1c…110c`
+- bundle sha256 `00f0b4a75fdcbb1a5613fcfa5c8f2d07c6e3f4e4e19743516e5742e929bfbdbf`
+- kit check: 17 passed, 0 failed, 5 skipped, 5 checked at submission
